@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletim Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<main class="container">
+    <div class="boletim">
+        
+        <h1> Boletim Escolar</h1>
+        <p class="subtitulo">Preencha os dados do aluno e as notas.</p>
+
+        <form method="post" action="boletim.php">
+
+            <div class="campo">
+                <label for="nome">Nome</label>
+                <input 
+                    type="text" 
+                    id="nome"
+                    name="nome" 
+                    placeholder="Digite seu nome"
+                    
+                >
+            </div>
+
+            <div class="campo">
+                <label for="matricula">Matrícula</label>
+                <input 
+                    type="text" 
+                    id="matricula"
+                    name="matricula" 
+                    placeholder="Digite sua matrícula"
+                    
+                >
+            </div>
+
+            <div class="notas">
+                <div class="campo">
+                    <label for="nota1">1º Bimestre</label>
+                    <input 
+                        type="text" 
+                        id="nota1"
+                        name="nota1" 
+                        placeholder="Nota"
+                        
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="nota2">2º Bimestre</label>
+                    <input 
+                        type="text" 
+                        id="nota2"
+                        name="nota2" 
+                        placeholder="Nota"
+                        
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="nota3">3º Bimestre</label>
+                    <input 
+                        type="text" 
+                        id="nota3"
+                        name="nota3" 
+                        placeholder="Nota"
+                        
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="nota4">4º Bimestre</label>
+                    <input 
+                        type="text" 
+                        id="nota4"
+                        name="nota4" 
+                        placeholder="Nota"
+
+                    >
+                </div>
+            </div>
+
+            <button type="submit">Enviar Boletim</button>
+
+        </form>
+
+    </div>
+</main>
+
+
+</body>
+</html>
